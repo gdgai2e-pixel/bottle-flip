@@ -2,7 +2,9 @@
 
 Батл-флип бутылкой прямо на рабочем столе Windows.
 
-**[Скачать BottleFlip.exe](https://github.com/gdgai2e-pixel/bottle-flip/releases/latest/download/BottleFlip.exe)**
+**[Скачать BottleFlip.zip](https://github.com/gdgai2e-pixel/bottle-flip/releases/latest/download/BottleFlip.zip)
+
+Распакуйте архив целиком и запустите `BottleFlip.exe` из папки.**
 
 ## Как играть
 - Зажмите бутылку левой кнопкой, махните вверх и отпустите.
